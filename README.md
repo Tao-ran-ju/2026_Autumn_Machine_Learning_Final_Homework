@@ -210,6 +210,8 @@ python code/task2_prediction.py
 - 原始数据集镜像：[qiuruiyu/tennessee-eastman-PCA](https://github.com/qiuruiyu/tennessee-eastman-PCA)
 - 实验环境：`2026_Spring` conda 虚拟环境，PyTorch 2.13.0+cu130
 
+```
+
 ---
 
 ## 许可
