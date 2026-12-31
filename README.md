@@ -19,14 +19,11 @@
 ├── README.md                      # 本文档
 ├── requirements.txt               # Python 依赖
 ├── download_data.py               # 一键下载原始 TE 数据集
-├── 实验报告.docx                   # 完整实验报告（含图表）
-├── 选题与实验方法参考.md            # 选题与方法规划参考
 │
 ├── code/
 │   ├── task1_classification.py    # 必做题：22 类故障分类
-│   ├── task2_prediction.py        # 选做题：LSTM 变量预测
-│   └── generate_report.py         # 自动生成 Word 实验报告
-│
+│   └── task2_prediction.py        # 选做题：LSTM 变量预测
+│   
 ├── data/
 │   ├── train_data.csv             # 划分后的训练集（含标签）
 │   ├── test_data.csv              # 划分后的测试集（含标签）
@@ -190,15 +187,11 @@ python code/task1_classification.py
 # 5. 运行选做题（LSTM 变量预测，约 1~2 分钟，自动使用 GPU）
 python code/task2_prediction.py
 
-# 6. 生成 Word 实验报告（读取 results/*.json 与 figures/*.png）
-python code/generate_report.py
-```
 
 运行后：
 - 训练/测试数据写入 `data/train_data.csv`、`data/test_data.csv`
 - 可视化图像写入 `figures/`
 - 指标写入 `results/`
-- 报告生成到根目录 `实验报告.docx`
 
 ---
 
