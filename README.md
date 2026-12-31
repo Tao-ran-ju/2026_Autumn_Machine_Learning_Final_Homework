@@ -1,0 +1,2 @@
+# 2026_Autumn_Machine_Learning_Final_Homework
+北京化工大学2026秋季机器学习实验课大作业仓库：包含实验所用的数据集和可复现的源代码
