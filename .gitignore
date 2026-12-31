@@ -1,0 +1,24 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- 原始第三方数据集（体积大，可通过 download_data.py 一键下载，见 README）----
+data/raw_tennessee-eastman-PCA/
+
+# ---- 训练好的模型文件（体积大，可通过运行代码重新训练得到）----
+*.joblib
+
+# ---- 作业说明 PDF（非本项目代码/数据内容）----
+大作业题目（完整版）.pdf
+
+# ---- 编辑器 / 系统文件 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
